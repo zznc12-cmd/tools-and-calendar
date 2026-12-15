@@ -1,0 +1,3 @@
+0c62073624b8ffd678e4bd63770ad1953dbd09e6524ecea963d778566cc35afc  tools-and-calendar-win-x64.zip
+08694b0bdf24d14538c9d59fb63060027eb1965d6b6276ff5312e068e85be448  Tools-and-Calendar.exe
+c3ff06c75c494082e1bc6d79fd0a9cc25030634b95fa99d2c8fc2546088e65bb  tools-and-calendar-source.zip
